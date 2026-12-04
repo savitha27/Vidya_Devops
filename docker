@@ -1,0 +1,1 @@
+Docker is an open-source platform that packages applications and all their dependencies into standardized, isolated units called containers. By bundling code, libraries, and configuration together, it eliminates the "it works on my machine" problem and ensures software runs consistently across laptops, test servers, and the cloud.
